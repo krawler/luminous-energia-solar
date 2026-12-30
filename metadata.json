@@ -1,0 +1,6 @@
+{
+  "name": "Lumina Solar",
+  "description": "Projetos personalizados, instalação e manutenção de sistemas de energia solar fotovoltaica para residências e empresas em Campinas e região, SP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

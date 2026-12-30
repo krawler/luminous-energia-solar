@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-verde-esmeralda: #087f5b;
+  --color-amarelo-solar: #ffc43d;
+  --color-verde-escuro: #12372a;
+  --color-cinza-claro: #f4f6f5;
+
+  --color-primary: #087f5b;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #e7f4eb;
+  --color-on-primary-container: #002115;
+
+  --color-secondary: #ffc43d;
+  --color-on-secondary: #12372a;
+  --color-secondary-container: #ffefd5;
+  --color-on-secondary-container: #261900;
+
+  --color-tertiary: #12372a;
+  --color-on-tertiary: #ffffff;
+
+  --color-surface: #ffffff;
+  --color-surface-container-low: #f4f6f5;
+  --color-surface-container: #eff1f0;
+  --color-surface-container-high: #e1e3e2;
+
+  --color-on-surface: #12372a;
+  --color-on-surface-variant: #3e4943;
+  --color-outline: #6e7a73;
+  --color-outline-variant: #d9e6dd;
+
+  --color-error: #ba1a1a;
+
+  --font-display: var(--font-poppins), "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Custom sleek styling for the solar simulator range slider */
+input[type="range"].lumina-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 9999px;
+  outline: none;
+}
+
+input[type="range"].lumina-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #087f5b;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(18, 55, 42, 0.35);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type="range"].lumina-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+  background: #12372a;
+}
+
+input[type="range"].lumina-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  background: #087f5b;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(18, 55, 42, 0.35);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
